@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Halloween Gecesi</title>
+
+<style>
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px 15px;
+}
+
+h1 {
+  color: orange;
+  margin-top: 100px;
+}
+
+p {
+  font-size: 19px;
+}
+
+button {
+  padding: 15px 30px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#yes {
+  background: orange;
+}
+
+#no {
+  background: #444;
+  color: white;
+}
+
+#surprise {
+  display: none;
+  font-size: 65px;
+  margin-top: 35px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎃 Halloween Gecesi</h1>
+
+<p>Benimle korku dolu bir geceye var mısın?</p>
+
+<button id="yes" onclick="accept()">EVET</button>
+<button id="no" onclick="reject()">HAYIR</button>
+
+<div id="surprise">👻</div>
+<p id="message"></p>
+
+<script>
+function accept() {
+  document.getElementById("surprise").style.display = "block";
+  document.getElementById("message").innerText =
+  "Sürpriz! Korku gecesine hoş geldin! 👻";
+}
+
+function reject() {
+  document.getElementById("message").innerText =
+  "Kaçış yok! Şaka şaka 😂";
+}
+</script>
+
+</body>
+</html>
