@@ -1,0 +1,2 @@
+# Lucifer
+Kendi kişisel sitem
