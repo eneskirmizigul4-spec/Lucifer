@@ -62,7 +62,7 @@ button {
 <div id="surprise">👻</div>
   <video id="myVideo" controls playsinline
 style="display:none; width:100%; max-width:500px;">
-  <source src="surpriz.mp4" type="video/mp4">
+  <source src="VID_20261213_130931"mp4 type="video/mp4">
   Tarayıcınız videoyu desteklemiyor.
   </video>
 <p id="message"></p>
@@ -72,7 +72,11 @@ function accept() {
   document.getElementById("surprise").style.display = "block";
   document.getElementById("message").innerText =
   "Sürpriz! Korku gecesine hoş geldin! 👻";
-}
+
+  const video = document.getElementById("myVideo");
+  video.style.display = "block";
+  video.play();
+  }
 
 function reject() {
   document.getElementById("message").innerText =
